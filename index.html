@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSONPlaceholder</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-wrapper">
+        <div class="blob blob-blue"></div>
+        <div class="blob blob-purple"></div>
+        <div class="blob blob-dark-blue"></div>
+        <div class="noise"></div>
+    </div>
+
+    <div class="container">
+        <h1>Dashboard de Posts</h1>
+
+        <!--TODO: seccion ver publicasion 1a1 (Proyecto2 de curso JS) -->
+        <section id="single-post-viewer">
+            <h4>Navegador de Posts</h4>
+            <div class="controls">
+                <button id="prev-post">Anterior</button>
+                <button id="next-post">Siguiente</button>
+            </div>
+            <div id="post-container"></div> <!--? Mostrador dianmico -->
+        </section>
+
+        <hr>
+
+        <!--TODO: seccion ver Todas las publicasion 1a1 (Proyecto1 de curso JS) -->
+        <section>
+            <h4>Todos los Posts:</h4>
+            <div id="Usuarios"></div> <!--? Mostrador dianmico -->
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
